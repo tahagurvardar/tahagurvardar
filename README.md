@@ -7,9 +7,9 @@
 
 <p><strong>Think. Build. Improve.</strong></p>
 
-<p>Computer Engineering Student · Backend &amp; Full-Stack Development · Software Systems</p>
+<p>Computer Engineering Student · Backend &amp; Full-Stack · Distributed Systems · AI Engineering</p>
 
-<p>I build practical software — from web platforms and APIs to distributed job engines and real-time desktop tools. My focus is on <strong>correctness, reliability, and maintainable engineering</strong>.</p>
+<p>I build practical software — from web platforms and event-driven services to distributed job engines and real-time desktop tools. I also develop AI-assisted engineering workflows and applied ML prototypes. My focus is on <strong>correctness, reliability, security, and maintainable engineering</strong>.</p>
 
 <p>
   <a href="https://www.linkedin.com/in/tahagurvardar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -24,7 +24,7 @@
 
 <p>
   <a href="https://github.com/tahagurvardar/forgegrid/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/ForgeGrid-v1.0.0-2EA043?style=flat-square&logo=github&logoColor=white" alt="ForgeGrid v1.0.0" /></a>
-  <a href="https://github.com/tahagurvardar/racelab/releases/tag/v2.0.0"><img src="https://img.shields.io/badge/RaceLab-v2.0.0-2EA043?style=flat-square&logo=github&logoColor=white" alt="RaceLab v2.0.0" /></a>
+  <a href="https://github.com/tahagurvardar/racelab/releases/tag/v2.2.0"><img src="https://img.shields.io/badge/RaceLab-v2.2.0-2EA043?style=flat-square&logo=github&logoColor=white" alt="RaceLab v2.2.0" /></a>
 </p>
 
 </div>
@@ -35,8 +35,10 @@
 
 - 🎓 Computer Engineering student at **Khazar University**
 - ⚙️ Building distributed systems, backend infrastructure, real-time desktop software, and full-stack applications
-- 💻 Working with **Go, Rust, TypeScript, React, PostgreSQL, gRPC, Docker, and Tauri**
-- 🌐 Interested in **distributed systems, concurrency, networking, backend architecture, observability, and developer tooling**
+- 💻 Working with **Go, Rust, TypeScript, Python, Java, React, PostgreSQL, Spring Boot, Kafka, gRPC, Docker, and Tauri**
+- 🌐 Interested in **distributed systems, concurrency, networking, backend architecture, observability, AI agent orchestration, and developer tooling**
+- 🤖 Developing human-reviewed AI-assisted workflows with specialized agents, MCP integrations, reusable skills, and local quality gates
+- 🧪 Applied ML coursework and prototypes covering NLP, computer vision, retrieval-augmented generation, and model evaluation
 - 🔐 Focused on correctness, failure handling, secure boundaries, and maintainable software
 - 🌍 Open to internships, junior software engineering roles, backend/systems opportunities, and remote work
 
@@ -51,6 +53,10 @@
 | **Systems & infrastructure** | Go services, gRPC, worker coordination, concurrency, observability |
 | **Desktop & real-time** | Rust / Tauri tools, UDP telemetry, local-first persistence |
 | **Quality & delivery** | Automated tests, debugging, Docker-based development, deployment |
+| **Event-driven microservices** | Spring Boot, Kafka, partition ordering, transactional idempotency, resilience patterns |
+| **AI-assisted engineering** | Specialized agent workflows, MCP tool integration, reusable skills, context budgeting, human review |
+| **Applied AI & ML** | Classification, semantic retrieval, RAG, computer vision, evaluation and Gradio prototypes |
+| **Automation & web tooling** | Python scripts, browser diagnostics, GitHub workflows, technical research |
 
 ---
 
@@ -59,10 +65,10 @@
 ### Systems & Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,rust,nodejs,postgres,docker,redis&perline=6" alt="Systems and backend stack" />
+  <img src="https://skillicons.dev/icons?i=go,rust,nodejs,java,spring,postgres,docker,redis,kafka&perline=9" alt="Systems and backend stack" />
 </p>
 
-`Go` · `Rust` · `Node.js` · `PostgreSQL` · `gRPC` · `Docker` · `Redis`
+`Go` · `Rust` · `Node.js` · `Java` · `Spring Boot` · `Spring Cloud OpenFeign` · `Apache Kafka` · `Resilience4j` · `PostgreSQL` · `gRPC` · `Docker` · `Redis`
 
 ### Frontend
 
@@ -94,7 +100,7 @@
   <img src="https://skillicons.dev/icons?i=prometheus,grafana,vitest,githubactions,git,github,vercel&perline=7" alt="Observability, testing and delivery stack" />
 </p>
 
-`OpenTelemetry` · `Prometheus` · `Jaeger` · `Playwright` · `Vitest` · `GitHub Actions` · `Git`
+`OpenTelemetry` · `Prometheus` · `Jaeger` · `Playwright` · `Vitest` · `JUnit` · `Maven` · `GitHub Actions` · `Git` · `Vercel` · `Docker Compose`
 
 ### APIs, Protocols & Reliability
 
@@ -108,6 +114,33 @@
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
 </p>
 
+### AI Engineering & Machine Learning
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn&perline=3" alt="Applied AI and machine learning stack" />
+</p>
+
+`Python` · `pandas` · `scikit-learn` · `TensorFlow` · `Keras` · `Hugging Face Transformers` · `Diffusers` · `Gradio`
+
+Applied project experience: classification, transfer learning, TF-IDF retrieval, embeddings, transformer-based NLP, retrieval-augmented generation (RAG), model evaluation, and transparent fallbacks.
+
+### AI-Assisted Development & Automation
+
+<p>
+  <img src="https://img.shields.io/badge/OpenCode-334155?style=flat-square" alt="OpenCode" />
+  <img src="https://img.shields.io/badge/Claude%20Code-334155?style=flat-square" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Codex%20CLI-334155?style=flat-square" alt="Codex CLI" />
+  <img src="https://img.shields.io/badge/MCP-334155?style=flat-square" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/Agent%20Skills-334155?style=flat-square" alt="Agent Skills" />
+  <img src="https://img.shields.io/badge/Serena-334155?style=flat-square" alt="Serena" />
+  <img src="https://img.shields.io/badge/Context7-334155?style=flat-square" alt="Context7" />
+  <img src="https://img.shields.io/badge/Ruflo-334155?style=flat-square" alt="Ruflo" />
+</p>
+
+`OpenCode` · `Claude Code` · `Codex CLI` · `MCP` · `Agent Skills` · `Serena` · `Context7` · `Ruflo` · `GitHub MCP` · `Chrome DevTools MCP`
+
+Additional workflow tooling: `Repomix` · `OpenSpec` · `RTK` · `Headroom` · `PowerShell` · `GitHub CLI` · `pnpm` · `uv`.
+
 ### Languages
 
 <p>
@@ -115,6 +148,21 @@
 </p>
 
 `Go` · `TypeScript` · `JavaScript` · `Rust` · `Python` · `Java` · `C#` · `C`
+
+---
+
+## 🤖 AI-Assisted Engineering Workflows
+
+I am developing a **local, human-supervised multi-agent engineering environment** to support software delivery, research, and quality assurance.
+
+- OpenCode-centered coordination with 13 specialized agent roles spanning architecture, backend, frontend, data, DevOps, security, QA, review, UI/UX, and research/business discovery.
+- MCP-based tool integration for code navigation, documentation retrieval, repository workflows, and browser diagnostics.
+- Reusable task-intake, preflight, quality, security-triage, evidence-reporting, context-budgeting, and routing skills.
+- Explicit permission boundaries and tested allow/deny rules for skill access.
+- An offline model-routing policy prototype based on task complexity, cost, data sensitivity, and approval requirements.
+- Specification-driven implementation, small reviewable changes, test evidence, and human approval before consequential actions.
+
+The goal is **better engineering outcomes, not unchecked autonomy**. AI-generated changes are subject to review, testing, and verification. The routing prototype is not a claim of deployed autonomous model switching or a production multi-agent service.
 
 ---
 
@@ -129,6 +177,8 @@
 | [**CommitTrail**](https://github.com/tahagurvardar/committrail) | Evidence-based engineering portfolio | Next.js · Prisma · PostgreSQL |
 | [**QueueForge**](https://github.com/tahagurvardar/queueforge) | Deterministic browser simulation | TypeScript · React · Web Workers |
 | [**WordX**](https://github.com/tahagurvardar/wordx) | Turkish / English word puzzle | Web application |
+| [**Microservices Lab**](https://github.com/tahagurvardar/microservices-lab) | Event ordering, idempotency and fault tolerance | Java · Spring Boot · Kafka · Resilience4j · PostgreSQL |
+| [**Smart Product Intelligence**](https://github.com/tahagurvardar/smart-product-intelligence) | Applied AI/ML capstone with multimodal workflows | Python · TensorFlow · Transformers · Gradio |
 
 <sub>Detailed architecture, behavior, and project links are listed below.</sub>
 
@@ -184,14 +234,15 @@ A Windows telemetry, automatic session recording, and in-game overlay applicatio
 - Click-through in-game F1 overlay
 - Bounded background telemetry and recording workers
 - Local-first storage and retention
+- F1 Telemetry Lab: synchronized lap comparison, time/distance alignment, replay and delta-time analysis (fixture-tested; real-recording validation pending)
 - Built with **Rust, Tauri, React, and TypeScript**
 
 <p>
   <a href="https://github.com/tahagurvardar/racelab">
     <img src="https://img.shields.io/badge/Repository-RaceLab-181717?style=for-the-badge&logo=github&logoColor=white" alt="RaceLab repository" />
   </a>
-  <a href="https://github.com/tahagurvardar/racelab/releases/tag/v2.0.0">
-    <img src="https://img.shields.io/badge/Release-v2.0.0-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="RaceLab v2.0.0" />
+  <a href="https://github.com/tahagurvardar/racelab/releases/tag/v2.2.0">
+    <img src="https://img.shields.io/badge/Release-v2.2.0-2EA043?style=for-the-badge&logo=github&logoColor=white" alt="RaceLab v2.2.0" />
   </a>
 </p>
 
@@ -328,10 +379,41 @@ An original Turkish and English word puzzle with multiple game modes.
 
 ---
 
+### 🔄 Microservices Lab — Event Ordering & Fault Tolerance
+
+University lab project demonstrating HTTP service integration, asynchronous event processing, and failure recovery in isolated Docker Compose environments.
+
+- Java, Spring Boot, Spring Cloud OpenFeign, Spring Data JPA and PostgreSQL
+- Kafka partition keys, partition-local ordering, offsets and concurrent consumers
+- Manual acknowledgments, crash/replay scenarios and transactional event deduplication
+- Resilience4j timeouts, bounded retries with exponential backoff, circuit breakers and fallbacks
+- Simulated payment idempotency using database constraints and overlapping requests
+- Reproducible PowerShell scripts, unit tests and documented test logs
+
+[Repository](https://github.com/tahagurvardar/microservices-lab) · [Weeks 11–12 lab](https://github.com/tahagurvardar/microservices-lab/tree/main/week11-12-lab) · [Verification evidence](https://github.com/tahagurvardar/microservices-lab/tree/main/week11-12-lab/evidence)
+
+---
+
+### 🧠 Smart Product Intelligence — Applied AI Engineering Capstone
+
+A multimodal product intelligence project based on the Amazon Reviews 2023 dataset, with modular notebooks and a Gradio application.
+
+- Data preparation, exploratory analysis, product-level data splitting and evaluation
+- Rating classification with scikit-learn and Keras MLP workflows
+- CNN and MobileNetV2 transfer-learning pipelines
+- TF-IDF similarity search, DistilBERT and transformer-based review processing
+- Retrieval-augmented question answering with evidence snippets
+- Diffusion image-generation workflows and explicit fallback behavior when model artifacts are unavailable
+
+[Repository](https://github.com/tahagurvardar/smart-product-intelligence)
+
+---
+
 ## 📂 Other Projects
 
 - [CareerBridge](https://github.com/tahagurvardar/careerbridge) — hiring platform with role-based workflows
-- [Smart Product Intelligence](https://github.com/tahagurvardar/smart-product-intelligence) — applied machine learning project
+- [AjanKatı](https://github.com/tahagurvardar/ajankati-architecture) — earlier desktop architecture prototype exploring Electron, SQLite, restricted CLI discovery, Windows ConPTY and process-lifecycle boundaries; development paused, not an autonomous agent product
+- [LifePilot AI](https://github.com/tahagurvardar/LifePilot-AI) — frontend SaaS dashboard demo with local persistence, bilingual UI and mock AI guidance (no live AI backend)
 - [WorldCupManager 2026](https://github.com/tahagurvardar/WorldCupManager-2026) — national-team management platform
 - [TurcoManager](https://github.com/tahagurvardar/TurcoManager) — football-management simulation
 - [Virtual Memory Manager](https://github.com/tahagurvardar/Virtual-Memory-Manager) — virtual-memory simulation
@@ -351,6 +433,10 @@ An original Turkish and English word puzzle with multiple game modes.
 - Desktop and native software
 - Full-stack product engineering
 - Automated testing and adversarial failure testing
+- Event-driven architecture, message ordering and idempotent consumers
+- Timeouts, retry policies, circuit breakers and graceful degradation
+- AI-assisted development, tool permissions, context management and verification
+- Applied ML, retrieval and evaluation
 
 ---
 
@@ -370,6 +456,19 @@ I enjoy designing the ownership rules, persistence boundaries, failure behavior,
 
 ---
 
+## 🌐 Freelance & Practical Automation
+
+Open to clearly scoped projects involving websites, booking and workflow systems, dashboards, backend/API integrations, and small-business automation.
+
+Current areas of practice and exploration include:
+
+- Technical SEO, crawlability, metadata, structured data and AI-search visibility (GEO)
+- Website and business requirements research, public-source prospect discovery, and opportunity analysis
+- Browser-based verification, Python scripting and local workflow automation
+- Experimental local speech translation and text-to-speech integration with OBS via WebSocket (prototype; not a production dubbing system)
+
+---
+
 ## 🎓 Education
 
 **Computer Engineering — Khazar University, Baku**
@@ -380,7 +479,7 @@ Relevant coursework includes Software Engineering, Data Structures and Algorithm
 
 ## 📫 Let's Connect
 
-Interested in my work, a junior/internship opportunity, or a clearly scoped freelance project? Find me here:
+Interested in my work, a junior/internship opportunity in software or AI engineering, or a clearly scoped freelance project? Find me here:
 
 <p>
   <a href="https://www.linkedin.com/in/tahagurvardar/"><img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
