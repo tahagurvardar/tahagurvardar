@@ -7,9 +7,9 @@
 
 <p><strong>Think. Build. Improve.</strong></p>
 
-<p>Computer Engineering Student · Backend &amp; Full-Stack · Distributed Systems · AI Engineering</p>
+<p>Computer Engineering Student · Backend Engineering · Full-Stack Development · Distributed Systems · Applied AI</p>
 
-<p>I build practical software — from web platforms and event-driven services to distributed job engines and real-time desktop tools. I also develop AI-assisted engineering workflows and applied ML prototypes. My focus is on <strong>correctness, reliability, security, and maintainable engineering</strong>.</p>
+<p>I build practical software — from web platforms and event-driven services to distributed job engines and real-time desktop tools. My focus is on <strong>correctness, reliability, security, and maintainable engineering</strong>.</p>
 
 <p>
   <a href="https://www.linkedin.com/in/tahagurvardar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -37,8 +37,7 @@
 - ⚙️ Building distributed systems, backend infrastructure, real-time desktop software, and full-stack applications
 - 💻 Working with **Go, Rust, TypeScript, Python, Java, React, PostgreSQL, Spring Boot, Kafka, gRPC, Docker, and Tauri**
 - 🌐 Interested in **distributed systems, concurrency, networking, backend architecture, observability, AI agent orchestration, and developer tooling**
-- 🤖 Developing human-reviewed AI-assisted workflows with specialized agents, MCP integrations, reusable skills, and local quality gates
-- 🧪 Applied ML coursework and prototypes covering NLP, computer vision, retrieval-augmented generation, and model evaluation
+- 🧪 Exploring applied machine learning, retrieval-augmented generation, and engineering automation through practical projects
 - 🔐 Focused on correctness, failure handling, secure boundaries, and maintainable software
 - 🌍 Open to internships, junior software engineering roles, backend/systems opportunities, and remote work
 
@@ -54,9 +53,8 @@
 | **Desktop & real-time** | Rust / Tauri tools, UDP telemetry, local-first persistence |
 | **Quality & delivery** | Automated tests, debugging, Docker-based development, deployment |
 | **Event-driven microservices** | Spring Boot, Kafka, partition ordering, transactional idempotency, resilience patterns |
-| **AI-assisted engineering** | Specialized agent workflows, MCP tool integration, reusable skills, context budgeting, human review |
 | **Applied AI & ML** | Classification, semantic retrieval, RAG, computer vision, evaluation and Gradio prototypes |
-| **Automation & web tooling** | Python scripts, browser diagnostics, GitHub workflows, technical research |
+| **Automation & developer tooling** | Python scripts, browser diagnostics, GitHub workflows, MCP integrations |
 
 ---
 
@@ -124,22 +122,9 @@
 
 Applied project experience: classification, transfer learning, TF-IDF retrieval, embeddings, transformer-based NLP, retrieval-augmented generation (RAG), model evaluation, and transparent fallbacks.
 
-### AI-Assisted Development & Automation
+### Developer Tooling
 
-<p>
-  <img src="https://img.shields.io/badge/OpenCode-334155?style=flat-square" alt="OpenCode" />
-  <img src="https://img.shields.io/badge/Claude%20Code-334155?style=flat-square" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Codex%20CLI-334155?style=flat-square" alt="Codex CLI" />
-  <img src="https://img.shields.io/badge/MCP-334155?style=flat-square" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/Agent%20Skills-334155?style=flat-square" alt="Agent Skills" />
-  <img src="https://img.shields.io/badge/Serena-334155?style=flat-square" alt="Serena" />
-  <img src="https://img.shields.io/badge/Context7-334155?style=flat-square" alt="Context7" />
-  <img src="https://img.shields.io/badge/Ruflo-334155?style=flat-square" alt="Ruflo" />
-</p>
-
-`OpenCode` · `Claude Code` · `Codex CLI` · `MCP` · `Agent Skills` · `Serena` · `Context7` · `Ruflo` · `GitHub MCP` · `Chrome DevTools MCP`
-
-Additional workflow tooling: `Repomix` · `OpenSpec` · `RTK` · `Headroom` · `PowerShell` · `GitHub CLI` · `pnpm` · `uv`.
+`VS Code` · `GitHub CLI` · `PowerShell` · `pnpm` · `uv` · `MCP`
 
 ### Languages
 
@@ -148,21 +133,6 @@ Additional workflow tooling: `Repomix` · `OpenSpec` · `RTK` · `Headroom` · `
 </p>
 
 `Go` · `TypeScript` · `JavaScript` · `Rust` · `Python` · `Java` · `C#` · `C`
-
----
-
-## 🤖 AI-Assisted Engineering Workflows
-
-I am developing a **local, human-supervised multi-agent engineering environment** to support software delivery, research, and quality assurance.
-
-- OpenCode-centered coordination with 13 specialized agent roles spanning architecture, backend, frontend, data, DevOps, security, QA, review, UI/UX, and research/business discovery.
-- MCP-based tool integration for code navigation, documentation retrieval, repository workflows, and browser diagnostics.
-- Reusable task-intake, preflight, quality, security-triage, evidence-reporting, context-budgeting, and routing skills.
-- Explicit permission boundaries and tested allow/deny rules for skill access.
-- An offline model-routing policy prototype based on task complexity, cost, data sensitivity, and approval requirements.
-- Specification-driven implementation, small reviewable changes, test evidence, and human approval before consequential actions.
-
-The goal is **better engineering outcomes, not unchecked autonomy**. AI-generated changes are subject to review, testing, and verification. The routing prototype is not a claim of deployed autonomous model switching or a production multi-agent service.
 
 ---
 
@@ -435,7 +405,7 @@ A multimodal product intelligence project based on the Amazon Reviews 2023 datas
 - Automated testing and adversarial failure testing
 - Event-driven architecture, message ordering and idempotent consumers
 - Timeouts, retry policies, circuit breakers and graceful degradation
-- AI-assisted development, tool permissions, context management and verification
+- Developer tooling, workflow automation, secure tool integration and verification
 - Applied ML, retrieval and evaluation
 
 ---
@@ -453,6 +423,18 @@ Systems where correctness matters when things go wrong:
 - state needing to survive process failures
 
 I enjoy designing the ownership rules, persistence boundaries, failure behavior, and tests that make these systems understandable and reliable.
+
+---
+
+## 🤖 Applied AI & Engineering Automation
+
+Alongside software engineering, I explore local, human-supervised agent workflows and applied machine learning through prototypes and coursework.
+
+- **Agent systems:** task decomposition, multi-agent orchestration, MCP integrations, reusable skills and permission boundaries.
+- **Experimental routing:** task-based model selection policies, context management and cost-aware workflows.
+- **Engineering practice:** specification-driven development, code review, automated tests, documented evidence and human approval for consequential actions.
+
+Development tools include OpenCode, Claude Code and Codex CLI. Agent workflows and model-routing policies are experimental, not production autonomous services.
 
 ---
 
@@ -479,7 +461,7 @@ Relevant coursework includes Software Engineering, Data Structures and Algorithm
 
 ## 📫 Let's Connect
 
-Interested in my work, a junior/internship opportunity in software or AI engineering, or a clearly scoped freelance project? Find me here:
+Interested in my work, an internship or junior software engineering opportunity, or a clearly scoped freelance project? Find me here:
 
 <p>
   <a href="https://www.linkedin.com/in/tahagurvardar/"><img src="https://img.shields.io/badge/LinkedIn-Professional%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
